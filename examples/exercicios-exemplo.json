@@ -1,0 +1,52 @@
+{
+  "titulo": "Exemplo de tradução",
+  "totalQuestoes": 2,
+  "questoes": [
+    {
+      "id": 1,
+      "nivel": "BASICO",
+      "categoria": "SAUDACOES",
+      "enunciado": "Bom dia.",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Good morning."
+        },
+        {
+          "id": "B",
+          "texto": "Good night."
+        },
+        {
+          "id": "C",
+          "texto": "Goodbye."
+        }
+      ],
+      "minhaResposta": null,
+      "gabarito": "A",
+      "explicacao": "Good morning é usado como saudação pela manhã."
+    },
+    {
+      "id": 2,
+      "nivel": "BASICO",
+      "categoria": "VOCABULARIO",
+      "enunciado": "Obrigado.",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Please."
+        },
+        {
+          "id": "B",
+          "texto": "Thank you."
+        },
+        {
+          "id": "C",
+          "texto": "Sorry."
+        }
+      ],
+      "minhaResposta": null,
+      "gabarito": "B",
+      "explicacao": "Thank you é uma forma de agradecer."
+    }
+  ]
+}
