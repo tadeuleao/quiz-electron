@@ -21,7 +21,7 @@
 
 .report{margin-top:28px;padding-top:24px;border-top:1px solid #dfe5dc}.report h3{font:normal 27px Georgia,serif;margin:0 0 8px;color:#24352f}.report-intro,.report-help{color:#586d5e;font-size:14px;line-height:1.5}.report-layout{display:flex;align-items:center;gap:32px;margin:22px 0}.pie-chart{width:145px;height:145px;flex:0 0 145px;border-radius:50%}.report-legend p{display:flex;gap:10px;align-items:flex-start;margin:14px 0;color:#586d5e;font-size:13px;line-height:1.5}.report-legend strong{color:#24352f;font-size:17px}.legend-dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-top:6px;flex:none}.correct-dot{background:#527c58}.wrong-dot{background:#bf6358}.report-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.report-actions .primary{margin:0;min-width:0;text-align:center}.report-actions .next-button:disabled{opacity:.5}.report-help{font-size:13px;margin-bottom:0}@media(max-width:480px){.report-layout{gap:18px}.pie-chart{width:110px;height:110px;flex-basis:110px}.report-actions button{width:100%}}
 
-.import-button{display:block;width:100%;margin-top:14px;padding:10px 12px;min-height:42px;text-align:center;border:1px solid #96b09a;border-radius:7px;background:transparent;color:#315d40;font-size:13px;font-weight:600}.import-button:hover{background:#edf5eb}.import-button:disabled{opacity:.5;cursor:wait}.import-status{color:#315d40;font-size:13px;line-height:1.5;margin:10px 0 0}
+.import-area{margin-top:auto}.import-button{display:block;width:100%;margin-top:0;padding:10px 12px;min-height:42px;text-align:center;border:1px solid #244c3b;border-radius:7px;background:#244c3b;color:#fff;font-size:13px;font-weight:600}.import-button:hover{background:#315e48}.import-button:disabled{opacity:.5;cursor:wait}.import-status{color:#315d40;font-size:13px;line-height:1.5;margin:10px 0 0}
 /* Compacta a prática em janelas desktop sem ocultar conteúdo em telas menores. */
 .input-row input { background: #fff; }
 @media (min-width: 761px) {
@@ -51,7 +51,7 @@
   .file-picker select { margin-top: 6px; }
   .file-picker small { margin-top: 4px; }
   .file-picker .text-button { padding-top: 4px; }
-  .import-button { margin-top: 6px; }
+  .import-button { margin-top: 0; }
   .track { margin-top: 8px; }
   .progress p { margin-top: 5px; }
   .input-row { margin-top: 6px; }
