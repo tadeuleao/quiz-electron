@@ -1,0 +1,11 @@
+node_modules/
+dist/
+backups/
+exercicios/
+.env
+.env.*
+*.log
+mysql-public-key.pem
+mysql-credential.bin
+inserts-exercicios.sql
+configuration.json
