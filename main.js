@@ -4,6 +4,7 @@ const fs = require('node:fs');
 const { MysqlQuiz, connectionOptions } = require('./mysql-quiz');
 const { savePassword, readPassword } = require('./mysql-credentials');
 const { validateImport } = require('./json-import');
+const { loadEnvironment } = require('./env-config');
 let window, tray, quiz, ticker, quitting = false;
 const appRoot = __dirname;
 
@@ -15,6 +16,7 @@ function createWindow() {
   window.on('close', e => { if (!quitting) { e.preventDefault(); window.hide(); } });
 }
 app.whenReady().then(async () => {
+  try { loadEnvironment({isPackaged:app.isPackaged,appRoot,executablePath:process.execPath}); } catch (err) { require('electron').dialog.showErrorBox('Não foi possível carregar a configuração',err.message); app.quit(); return; }
   if (process.argv.includes('--save-mysql-credential')) { try { if (!process.env.QUIZ_DB_PASSWORD) throw new Error('Senha não informada.'); savePassword(safeStorage, app.getPath('userData'), process.env.QUIZ_DB_PASSWORD); app.exit(0); } catch (err) { console.error(err.message); app.exit(1); } return; }
   try { const options=connectionOptions(); if (!process.env.QUIZ_DB_PASSWORD) options.password=readPassword(safeStorage,app.getPath('userData')); quiz = await MysqlQuiz.open(options); } catch (err) { require('electron').dialog.showErrorBox('Não foi possível abrir o quiz', err.message); app.quit(); return; }
   createWindow();

@@ -48,7 +48,15 @@ Instale as dependências:
 npm ci
 ```
 
-Configure a conexão usando variáveis de ambiente, conforme necessário:
+Copie `.env.example` para `.env` na pasta do projeto e ajuste os valores:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+O `.env` contém informações locais e é ignorado pelo Git. A senha pode ficar vazia para usar a credencial protegida do Windows, quando existir; se você preencher a senha no `.env`, ela ficará em texto simples no seu computador. Valores já definidos no ambiente têm prioridade sobre os do arquivo. O executável procura primeiro um `.env` ao lado dele; quando está em `dist` dentro do projeto, usa o `.env` do projeto se não houver um junto ao executável. Uma versão copiada para outra pasta precisa de um `.env` junto ao executável ou variáveis de ambiente configuradas.
+
+Campos disponíveis:
 
 | Variável | Padrão | Uso |
 | --- | --- | --- |

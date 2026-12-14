@@ -21,7 +21,7 @@ try {
   fs.renameSync(path.join(output, 'electron.exe'), path.join(output, 'Quiz de Ingles.exe'));
   const appDir = path.join(output, 'resources', 'app');
   fs.mkdirSync(appDir, {recursive:true});
-  for (const name of ['package.json','main.js','mysql-quiz.js','mysql-credentials.js','json-import.js','preload.js','index.html','renderer.js','style.css']) fs.copyFileSync(path.join(root,name),path.join(appDir,name));
+  for (const name of ['package.json','main.js','mysql-quiz.js','mysql-credentials.js','env-config.js','json-import.js','preload.js','index.html','renderer.js','style.css']) fs.copyFileSync(path.join(root,name),path.join(appDir,name));
   const publicKey = process.env.QUIZ_DB_PUBLIC_KEY || path.join(root,'mysql-public-key.pem');
   if (!fs.existsSync(publicKey)) throw new Error('Configure QUIZ_DB_PUBLIC_KEY ou adicione mysql-public-key.pem com a chave pública confiável do MySQL.');
   fs.copyFileSync(publicKey,path.join(appDir,'mysql-public-key.pem'));

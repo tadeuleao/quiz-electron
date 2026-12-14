@@ -4,6 +4,7 @@ backups/
 exercicios/
 .env
 .env.*
+!.env.example
 *.log
 mysql-public-key.pem
 mysql-credential.bin
