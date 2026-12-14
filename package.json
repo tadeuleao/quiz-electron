@@ -13,6 +13,7 @@
     "electron": "^33.4.11"
   },
   "dependencies": {
+    "dotenv": "^18.0.10",
     "mysql2": "^3.26.1"
   }
 }
